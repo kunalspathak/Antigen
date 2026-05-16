@@ -24,4 +24,3 @@ TODO:
 - Various configurations
 - CSEs
 - Classes
-- CI pipeline
